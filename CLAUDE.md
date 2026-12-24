@@ -24,3 +24,8 @@ Site entre potes : Yetisports 3 (Seal Bounce, SWF via Ruffle) + classements, Bat
 - Skull King : règles détaillées dans `docs/skull-king-decisions.md`. Joker 15 = jaune/violet/vert, prend la couleur demandée, jamais noir.
 - Skull King : la couleur demandée est celle de la 1re carte de couleur posée dans le pli, même après des cartes spéciales. Moteur dans `supabase/functions/yeti-skull/`, tests : `tests/skull-engine-test.html`.
 - Erreurs JS des joueurs : `yeti_private.push_debug` (step = 'jserr').
+
+## Avant de modifier et avant de finir
+- Lire `docs/PRODUCT.md`, `docs/DESIGN.md` ou `docs/SECURITY.md` selon ce qu'on touche. Ce dépôt est public : n'y décrire aucune faille.
+- Après chaque modification : compétence `verify`. Avant une mise en ligne : `/code-review low`.
+- Une décision qui change se reporte dans le document concerné.
