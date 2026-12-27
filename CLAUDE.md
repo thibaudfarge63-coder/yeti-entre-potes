@@ -17,6 +17,12 @@ Site entre potes : Yetisports 3 (Seal Bounce, SWF via Ruffle) + classements, Bat
 - Textes du site en français familier, heures en Europe/Paris.
 - Admin = Thibaud (is_admin), modo = Alexandre (is_mod) : seuls eux suppriment des parties.
 
+## Façon de travailler
+- Pendant le travail, teste seulement ce qui a changé. Suite complète une fois, à la fin.
+- Fais ce qui est demandé. Liste le reste à la fin sans y toucher.
+- Bug difficile ou migration : vérifie autant que nécessaire.
+- Après 3 échecs sur le même test, arrête-toi et explique.
+
 ## Décisions à garder
 - Notifs de jeu : une seule par tour, après 1 min d'inaction, seulement si le joueur n'est pas sur le site. Invitations = « ton tour ». Autres notifs : pas deux fois le même type en moins d'1 min.
 - Quand une partie se lance, les autres salons en attente du même jeu qui partagent un joueur sont supprimés.
